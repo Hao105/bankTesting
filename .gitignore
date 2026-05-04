@@ -1,0 +1,12 @@
+# PDF 題本（視需求可打開，建議忽略以避免儲存庫過度膨脹）
+*.pdf
+
+# Python 暫存檔
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 作業系統暫存檔
+.DS_Store
+Thumbs.db
+Desktop.ini
